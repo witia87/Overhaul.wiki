@@ -1,2 +1,4 @@
-1. Design document  
+Design document  
+- [[Story]] 
+- [[Game mechanics]] 
 - [[Art]]  
