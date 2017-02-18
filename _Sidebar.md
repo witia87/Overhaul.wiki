@@ -1,3 +1,2 @@
-1. Design document
-
-+ [Art]
+Design document
++ [[Art]]
