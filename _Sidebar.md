@@ -1,2 +1,2 @@
-Design document  
-\- [[Art]]  
+1. Design document  
+- [[Art]]  
