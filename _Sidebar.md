@@ -4,4 +4,4 @@ Design document
 \- [[Art]]   
 
 Milestones  
-\- [[v 0.1]]
+\- [[v. 0.1]]
