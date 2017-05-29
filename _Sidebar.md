@@ -3,5 +3,5 @@ Design document
 \- [[Game mechanics]]  
 \- [[Art]]   
 
-Milestones
+Milestones  
 \- [[v 0.1]]
