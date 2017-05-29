@@ -17,4 +17,4 @@ The purpuse of this version is to present a first chunk of mechanics inteded for
 
 ### Art:
 1. Polished Saldat sprites and animator,
-2. 3D level design should present a proof of pixelation concept (2D sprites nicely blending with overal 3D pixelated level).
+2. 3D level design should present a proof of pixelation concept (2D sprites nicely blending with 3D pixelated level).
