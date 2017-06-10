@@ -1,7 +1,10 @@
 Design document  
 \- [[Story]]  
 \- [[Game mechanics]]  
-\- [[Art]]   
-
+\- [[Art]]  
+  
 Milestones  
 \- [[v. 0.1]]
+  
+Documentation  
+\- Pixelization
