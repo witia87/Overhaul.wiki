@@ -7,4 +7,4 @@ Milestones
 \- [[v. 0.1]]
   
 Documentation  
-\- Pixelization
+\- [[Pixelization]]
