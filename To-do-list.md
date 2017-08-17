@@ -4,6 +4,7 @@
 3. Add Crouching animations to Legs and Torso animators.
 3. Prototype animator for Unit falling down and loosing its balance.
 4. Add recognizing the balance (left leg/right leg) of the Unit's model. (requires model to provide information about current balance) (??)
+5. Regulate Physics materials and modules parameters so the Units movements are attractive to steer.
 
 ## Model:  
 1. Add crouching functionality
