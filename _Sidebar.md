@@ -1,5 +1,8 @@
+Workflow  
+\- [[To do list]]  
+
 Design document  
-\- [[Story]]  
+\- [[Game concept]]  
 \- [[Game mechanics]]  
 \- [[Art]]  
   
@@ -9,4 +12,3 @@ Milestones
 Documentation  
 \- [[Unity Event Functions]]  
 \- [[Pixelization]]  
-\- [[To do list]]  
