@@ -5,6 +5,7 @@
 3. Prototype animator for Unit falling down and loosing its balance.
 4. Add recognizing the balance (left leg/right leg) of the Unit's model. (requires model to provide information about current balance) (??)
 5. Regulate Physics materials and modules parameters so the Units movements are attractive to steer.
+6. Create example 3D scenery that would look good with the Pixelation framework. (best would be without the use of textures so that the  Fracturing and Destruction can be used properly.
 
 ## Model:  
 1. Add crouching functionality
@@ -13,3 +14,4 @@
 4. Extend Unit's movement mechanics so it changes balance from left foot, to the right. (??)
 5. Add universal Object pooling and use it to improve performance of bullets shooting.
 6. Optimize AI performance: add pathfinding co-routines and limitations.
+7. Test and analyze applicability of Fracturing and Destruction lib (https://www.assetstore.unity3d.com/en/#!/content/9411) (requires view to  
