@@ -1,0 +1,1 @@
+1. http://store.steampowered.com/app/606030/Meganoid/ - why Meganoid isn't interesting - covers "hacking" mechanics flaws and other. Points https://www.youtube.com/watch?v=cjbGvtMSZrQ as a great hacking example. 
