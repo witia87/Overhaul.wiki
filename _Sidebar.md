@@ -12,6 +12,7 @@ Milestones
 Documentation  
 \- [[Unity Event Functions]]  
 \- [[Pixelization]]  
+\- [[Line of Sight]]  
 
 Market analysis  
 \- [[Helpful reviews]]  
