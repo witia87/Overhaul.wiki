@@ -13,6 +13,7 @@ Documentation
 \- [[Unity Event Functions]]  
 \- [[Pixelization]]  
 \- [[Line of Sight]]  
+\- [[GUI Architecture]]   
 
 Market analysis  
 \- [[Helpful reviews]]  
