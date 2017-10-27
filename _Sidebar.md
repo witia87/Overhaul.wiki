@@ -12,7 +12,7 @@ Milestones
 Documentation  
 \- [[Unity Event Functions]]  
 \- [[Pixelization]]  
-\- [[Sight (juice)]]  
+\- [[Sight]]  
 \- [[Vision]]   
 \- [[GUI Architecture]]   
 
