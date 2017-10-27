@@ -1,0 +1,2 @@
+1. Vision mechanism should be improved by raycasting no only to the middle of the unit, but also top, bottom, left, right, back and front.
+2. The calculations should be spread in time with the coroutine mechanism.
