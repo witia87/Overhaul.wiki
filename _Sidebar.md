@@ -12,8 +12,8 @@ Milestones
 Documentation  
 \- [[Unity Event Functions]]  
 \- [[Pixelization]]  
-\- [[Line of Sight]]  
-\- [[sight]]   
+\- [[Sight (juice)]]  
+\- [[Vision]]   
 \- [[GUI Architecture]]   
 
 Market analysis  
